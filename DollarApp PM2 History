@@ -1,0 +1,758 @@
+    1  ls
+    2  curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
+    3  export NVM_DIR="$([ -z "${XDG_CONFIG_HOME-}" ] && printf %s "${HOME}/.nvm" || printf %s "${XDG_CONFIG_HOME}/nvm")"
+    4  [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh" # This loads nvm
+    5  gs
+    6  s
+    7  ls
+    8  nvm install stable
+    9  npm install -g pm2
+   10  sudo apt install postgresql postgresql-contrib
+   11  sudo -u postgres psql
+   12  sudo apt update
+   13  sudo apt install nginx
+   14  sudo ufw app list
+   15  sudo ufw allow 'Nginx Full'
+   16  sudo ufw allow 'OpenSSH'
+   17  sudo ufw status
+   18  systemctl status nginx
+   19  curl -4 icanhazip.com
+   20  sudo ufw enable
+   21  sudo ufw status
+   22  sudo systemctl enable nginx
+   23  nano /etc/nginx/sites-enabled/default 
+   24  nginx -t
+   25  sudo systemctl reload nginx
+   26  sudo snap install --classic certbot
+   27  sudo ln -s /snap/bin/certbot /usr/bin/certbot
+   28  sudo certbot --nginx
+   29  sudo certbot renew --dry-run
+   30  curl -4 icanhazip.com
+   31  pwd
+   32  ls
+   33  cd backend/
+   34  ls
+   35  npm install -g yarn
+   36  ls
+   37  yarn
+   38  ls
+   39  yarn start
+   40  yarn generate
+   41  yarn start
+   42  ls
+   43  c
+   44  cd
+   45  cd backend/
+   46  pm2 start 'yarn start' --name 'dollarapp' --time
+   47  pm2 startup systemd
+   48  pm2 startup 
+   49  pm2 systemd
+   50  gs
+   51  pm2 logs 0
+   52  cd ..
+   53  pm2 logs 0
+   54  ls
+   55  cd backend/
+   56  ls
+   57  npx prisma db seed
+   58  npx prisma db push
+   59  ls
+   60  cat .env 
+   61  npx prisma db push
+   62  sudo -u postgres psql
+   63  npx prisma db push
+   64  cat .env 
+   65  sudo -u postgres psql
+   66  npx prisma db push
+   67  sudo -u postgres psql
+   68  npx prisma db push
+   69  npx prisma db seed
+   70  pm2 logs 0
+   71  ls
+   72  yarn generate
+   73  cd
+   74  cd backend/
+   75  ls
+   76  pm2 logs 0
+   77  npx prisma db push
+   78  npx prisma db seed
+   79  pm2 logs
+   80  ls
+   81  cd backend/
+   82  ls
+   83  pm2 logs
+   84  gs
+   85  ls
+   86  npx prisma db push
+   87  npx prisma db seed
+   88  pm2 logs
+   89  curl -4 icanhazip.com
+   90  pm2 logs
+   91  sudo nano /etc/postgresql/16/main/postgresql.conf 
+   92  sudo nano /etc/postgresql/16/main/pg_hba.conf 
+   93  sudo service postgresql restart 
+   94  firewall-cmd --permanent --add-service=postgresql;firewall-cmd --reload
+   95  apt install firewalld
+   96  firewall-cmd --permanent --add-service=postgresql;firewall-cmd --reload
+   97  sudo nano /etc/postgresql/16/main/pg_hba.conf 
+   98  sudo service postgresql restart 
+   99  curl -4 icanhazip.com
+  100  sudo nano /etc/postgresql/16/main/pg_hba.conf 
+  101  psql postgres://dennohpeter:Zq53MoouUDaDB3GcRnpp@104.248.252.176:5432/dollarmarkets
+  102  psql postgres://dennohpeter:Zq53MoouUDaDB3GcRnpp@206.189.250.16/dollarmarkets
+  103  sudo nano /etc/postgresql/16/main/pg_hba.conf 
+  104  sudo nano /etc/postgresql/16/main/postgresql.conf 
+  105  sudo nano /etc/postgresql/16/main/postgresql.conf 
+  106  sudo nano /etc/postgresql/16/main/pg_hba.conf 
+  107  sudo ufw status
+  108  firewall-cmd -get-services
+  109  firewall-cmd --get-services
+  110  firewall-cmd --reloadCopied!
+  111  firewall-cmd --reload
+  112  sudo firewall-cmd --list-services
+  113  sudo firewall-cmd --list-ports
+  114  sudo nano /etc/postgresql/16/main/pg_hba.conf 
+  115  sudo service postgresql restart
+  116  firewall-cmd -get-services
+  117  firewall-cmd --get-services
+  118  sudo firewall-cmd --permanent --add-port=22/tcp
+  119  sudo firewall-cmd --permanent --add-port=443/tcp
+  120  firewall-cmd --reload
+  121  pm2 logs 0
+  122  npx prisma db push
+  123  ls
+  124  cd backend/
+  125  npx prisma db push
+  126  pm2 logs 0
+  127  firewall-cmd --get-services
+  128  sudo firewall-cmd --permanent --add-port=5432/tcp
+  129  firewall-cmd --reload
+  130  firewall-cmd --get-services
+  131  pm2 logs 0
+  132  firewall-cmd --list-all
+  133  firewall-cmd --list-ports
+  134  firewall-cmd --list-all
+  135  ls
+  136  yarn prisma studio
+  137  pm2 logs 0
+  138  ls
+  139  cd backend/
+  140  cat .env 
+  141  ls
+  142  sudo nano /etc/postgresql/16/main/pg_hba.conf 
+  143  sudo nano /etc/postgresql/16/main/postgresql.conf 
+  144  sudo lsof -nP -iTCP -sTCP:LISTEN
+  145  sudo lsof -nP -i:5054Copied!
+  146  sudo lsof -nP -i:5054
+  147  sudo lsof -nP -i:5432
+  148  sudo netstat -tunpl
+  149  sudo tcpdump -ni any port 80 -vv -s0 -w http.pcap
+  150  sudo tcpdump -ni any port 5432 -vv -s0 -w http.pcap
+  151  sudo nano /etc/postgresql/16/main/pg_hba.conf 
+  152  gs
+  153  ls
+  154  sudo ufw list
+  155  sudo ufw disable
+  156  sudo ufw enable
+  157  sudo ufw app list
+  158  cat /etc/firewalld/zones/public.xml
+  159  sudo apt purge firewalld 
+  160  rm -rf /etc/firewalld/
+  161  rm -rf /etc/firewalld/zones/etc/firewalld/zones
+  162  rm -rf /etc/firewalld/zones
+  163  sudo ufw app list
+  164  sudo ufw allow 5432
+  165  sudo ufw app list
+  166  sudo ufw show added
+  167  sudo ufw enable
+  168  sudo nano /etc/postgresql/16/main/postgresql.conf 
+  169  sudo nano /etc/postgresql/16/main/pg_hba.conf
+  170  sudo service postgresql restart
+  171  cat .env
+  172  ls
+  173  cd backend/
+  174  cat .env
+  175  pm2 logs 0
+  176  npx prisma db push
+  177  cd backend/
+  178  npx prisma db push
+  179  npx prisma db seed
+  180  npx prisma db push
+  181  npx prisma db seed
+  182  sudo nano /etc/postgresql/16/main/pg_hba.conf
+  183  sudo service postgresql restart
+  184  pm2 logs 
+  185  cd backend/
+  186  npx prisma db push
+  187  npx prisma db seed
+  188  pm2 logs 0
+  189  gs
+  190  ls
+  191  npx prisma db push
+  192  npx prisma db seed
+  193  pm2 logs 0
+  194  cat .env 
+  195  pm2 logs 0
+  196  npx prisma db push
+  197  npx prisma db seed
+  198  pm2 logs 
+  199  npx prisma db push
+  200  npx prisma db seed
+  201  pm2 logs 0
+  202  npx prisma db seed
+  203  pm2 logs 
+  204  npx prisma db seed
+  205  npx prisma db push
+  206  npx prisma db seed
+  207  pm2 logs
+  208  npx prisma db push
+  209  npx prisma db seed
+  210  pm2 logs 
+  211  ks
+  212  ls
+  213  cd backend/
+  214  ls
+  215  pm2 logs 0
+  216  npx prisma db push
+  217  npx prisma db seed
+  218  pm2 logs
+  219  ls
+  220  pm2 logs
+  221  sudo nano /etc/postgresql/16/main/pg_hba.conf
+  222  sudo service postgresql restart
+  223  psql postgres://dennohpeter:Zq53MoouUDaDB3GcRnpp@206.189.250.16/dollarmarkets
+  224  sudo -u postgres psql
+  225  \q
+  226  ls
+  227  sudo service postgresql restart
+  228  \q
+  229  exit
+  230  sudo -u postgres psql
+  231  ls
+  232  cd backend/
+  233  ls
+  234  npx prisma db push
+  235  npx prisma db seed
+  236  pm2 logs
+  237  pm2  logs 0
+  238  pm2 logs
+  239  ls
+  240  cd backend/
+  241  ls
+  242  cat .env 
+  243  pm2 logs 0
+  244  ls
+  245  ls 
+  246  pm2 logs 0
+  247  cd backend/
+  248  ls
+  249  npx prisma db push
+  250  npx prisma db seed
+  251  pm2 logs 0
+  252  ls
+  253  cat .env
+  254  sudo -u postgres psql
+  255  pm2 logs 
+  256  pm2  logs
+  257  cd backend/
+  258  ls
+  259  npx prisma db push
+  260  npx prisma db seed
+  261  pm2 logs
+  262  sudo -u postgres psql
+  263  sudo nano /etc/postgresql/16/main/pg_hba.conf
+  264  sudo service postgresql restart
+  265  pm2 logs 0
+  266  pm2 logs 
+  267  cd backend/
+  268  ls
+  269  npx prisma db push
+  270  npx prisma db seed
+  271  pm2 logs 0
+  272  ls
+  273  pm2 logs
+  274  cd backend/
+  275  npx prisma db push
+  276  npx prisma db seed
+  277  pm2 logs -
+  278  pm2 logs 0
+  279  npx prisma db seed
+  280  cd backend/
+  281  ls
+  282  lls
+  283  ls
+  284  cat http.pcap 
+  285  q
+  286  ls
+  287  cd backend/
+  288  ls
+  289  pm2 logs
+  290  npx prisma db push
+  291  npx prisma db seed
+  292  gs
+  293  npx prisma db push
+  294  npx prisma db generate
+  295  npx prisma generate
+  296  npx prisma db seed
+  297  cd ..
+  298  ls
+  299  cd backend/
+  300  ls
+  301  cd
+  302  ls
+  303  cd backend/
+  304  ls
+  305  npx prisma db seed
+  306  pm2 logs 0
+  307  ls
+  308  cd n
+  309  cd backend/
+  310  ls
+  311  gs
+  312  cd bac
+  313  cd 
+  314  cd backend/
+  315  npx prisma db push
+  316  cd backend/
+  317  ls
+  318  npx prisma db push
+  319  ls
+  320  npx prisma db seed
+  321  exit
+  322  ls
+  323  cd backend/
+  324  npx prisma db push
+  325  gs
+  326  ls
+  327  cd backend/
+  328  npx prisma db push
+  329  pm2 logs
+  330  ls
+  331  cd backend/
+  332  ls
+  333  cat .env
+  334  ls
+  335  pm2 logs 0
+  336  ls
+  337  cd backend/
+  338  ls
+  339  ls prisma/
+  340  ls
+  341  cd ..
+  342  npx
+  343  npx prisma migrate reset
+  344  ls
+  345  cd backend/
+  346  ls
+  347  npx prisma migrate reset
+  348  pm2 restart all
+  349  ls
+  350  pm2 logs 
+  351  sudo nano /etc/postgresql/16/main/pg_hba.conf
+  352  ls
+  353  sudo nano /etc/postgresql/16/main/pg_hba.conf
+  354  sudo service postgresql restart
+  355  ls
+  356  sudo nano /etc/postgresql/16/main/pg_hba.conf
+  357  less /var/log/syslog
+  358  ls
+  359  cd backend/
+  360  ls
+  361  pm2 logs
+  362  ls
+  363  cd
+  364  ssh-keygen
+  365  ls
+  366  cat ~/.ssh/authorized_keys 
+  367  ls
+  368  cd backend/
+  369  ls
+  370  cat ~/.ssh/authorized_keys 
+  371  ls
+  372  htop
+  373  la
+  374  sudo service postgresql stop
+  375  pm2 logs
+  376  pm2 restart all
+  377  pm2 log
+  378  ls
+  379  cd backend/
+  380  npx prisma generate
+  381  npx prisma db push
+  382  sudo systemctl status postgresql
+  383  ls
+  384  sudo nano /etc/postgresql/16/main/pg_hba.conf
+  385  sudo nano /etc/postgresql/16/main/postgresql.conf 
+  386  sudo systemctl restart postgresql
+  387  pm2 restart all
+  388  npx prisma db push
+  389  npx prisma migrate reset
+  390  pm2 restart all
+  391  pm2 log
+  392  pm2 log 
+  393  ls
+  394  pm2 logs 0
+  395  ls
+  396  sudo nano /etc/postgresql/16/main/pg_hba.conf
+  397  ls
+  398  exit
+  399  pm2 log 
+  400  pm2 log
+  401  ls
+  402  pm2 logs
+  403  exit
+  404  pm2 restart all
+  405  pm2 log
+  406  pm2 restart all
+  407  pm2 log 
+  408  pm2 log
+  409  pm2 log 
+  410  clear
+  411  ls
+  412  cd backend/
+  413  npx prisma db push
+  414  npx prisma generate
+  415  npx prisma db push
+  416  npx prisma db push --force
+  417  npx prisma db push --accept-data-loss
+  418  ls
+  419  npx prisma db push --force-reset
+  420  pm2 restart all
+  421  npx prisma db seed
+  422  pm2 log 
+  423  pm2 log
+  424  ls
+  425  cd backend/
+  426  npx prisma db seed
+  427  pm2 log 
+  428  cd backend/
+  429  npx prisma generate
+  430  clear
+  431  npx prisma db push
+  432  npx prisma db seed
+  433  cd backend/
+  434  ls
+  435  pm2 log
+  436  clear
+  437  cd
+  438  npx puppeteer browsers install chrome
+  439  pm2 restart all
+  440  pm2 log
+  441  ls
+  442  cd backend/
+  443  yarn 
+  444  clear
+  445  vim package.json 
+  446  yarn add puppeteer
+  447  yarn add node-cron
+  448  yarn add types/node-cron -D
+  449  yarn add @types/node-cron -D
+  450  ls
+  451  clear
+  452  pm2 stop 
+  453  pm2 stop all
+  454  pm2 rstart all
+  455  pm2 restart all
+  456  pm2 log 
+  457  sudo apt update && sudo apt install -y gconf-service libgbm-dev libasound2 libatk1.0-0 libc6 libcairo2 libcups2 libdbus-1-3 libexpat1 libfontconfig1 libgcc1 libgconf-2-4 libgdk-pixbuf2.0-0 libglib2.0-0 libgtk-3-0 libnspr4 libpango-1.0-0 libpangocairo-1.0-0 libstdc++6 libx11-6 libx11-xcb1 libxcb1 libxcomposite1 libxcursor1 libxdamage1 libxext6 libxfixes3 libxi6 libxrandr2 libxrender1 libxss1 libxtst6 ca-certificates fonts-liberation libappindicator1 libnss3 lsb-release xdg-utils wget
+  458  sudo apt-get install build-essential libssl-dev
+  459  sudo apt-get install libx11-xcb1 libxcomposite1 libxi6 libxext6 libxtst6 
+  460  clear
+  461  pm2 restart all
+  462  pm2 log
+  463  pm2 stop all
+  464  ls
+  465  vim package.json 
+  466  yarn start
+  467  sudo apt-get install libnss3-dev
+  468  sudo apt-get install -y gconf-service libasound2 libatk1.0-0 libc6 libcairo2 libcups2 libdbus-1-3 libexpat1 libfontconfig1 libgcc1 libgconf-2-4 libgdk-pixbuf2.0-0 libglib2.0-0 libgtk-3-0 libnspr4 libpango-1.0-0 libpangocairo-1.0-0 libstdc++6 libx11-6 libx11-xcb1 libxcb1 libxcomposite1 libxcursor1 libxdamage1 libxext6 libxfixes3 libxi6 libxrandr2 libxrender1 libxss1 libxtst6 ca-certificat
+  469  apt update
+  470  sudo apt-get install -y gconf-service libasound2 libatk1.0-0 libc6 libcairo2 libcups2 libdbus-1-3 libexpat1 libfontconfig1 libgcc-s1 libgconf-2-4 libgdk-pixbuf2.0-0 libglib2.0-0 libgtk-3-0 libnspr4 libpango-1.0-0 libpangocairo-1.0-0 libstdc++6 libx11-6 libx11-xcb1 libxcb1 libxcomposite1 libxcursor1 libxdamage1 libxext6 libxfixes3 libxi6 libxrandr2 libxrender1 libxss1 libxtst6 ca-certificates
+  471  sudo apt-get install -y libasound2t64 libatk1.0-0t64 libc6 libcairo2 libcups2t64 libdbus-1-3 libexpat1 libfontconfig1 libgcc-s1 libgdk-pixbuf2.0-0 libglib2.0-0t64 libgtk-3-0t64 libnspr4 libpango-1.0-0 libpangocairo-1.0-0 libstdc++6 libx11-6 libx11-xcb1 libxcb1 libxcomposite1 libxcursor1 libxdamage1 libxext6 libxfixes3 libxi6 libxrandr2 libxrender1 libxss1 libxtst6 ca-certificates fonts-liberation libnss3 lsb-release xdg-utils wget libgbm-dev
+  472  yarn start
+  473  vim package.json 
+  474  yarn dev
+  475  pm2 restart all
+  476  pm2 log
+  477  clear
+  478  pm2 restart
+  479  pm2 restart all
+  480  pm2 log
+  481  lls
+  482  pm2 log 
+  483  clear
+  484  pm2 log 
+  485  clear
+  486  cd  ack
+  487  cd backend/
+  488  npx prisma DB PUSH
+  489  npx prisma db push
+  490  npx prisma generate
+  491  npx prisma db push
+  492  clear
+  493  pm2 restart all
+  494  pm2 log 
+  495  pm2 log
+  496  pm2  log
+  497  cd backend/
+  498  npx prisma generate
+  499  npx prisma db push
+  500  cd backend/
+  501  npx prisma generate
+  502  clear
+  503  npx prisma db seed
+  504  cl;ar
+  505  clear
+  506  npx prisma db push
+  507  npx prisma db seed
+  508  pm2 log 
+  509  clear
+  510  cd backend/
+  511  npx prisma db geneare
+  512  npx prisma db generate
+  513  npx prisma generate
+  514  npx prisma db push
+  515  clear
+  516  ls
+  517  cd backend/
+  518  ls
+  519  cd backend/
+  520  npx prisma generate
+  521  npx prisma db push
+  522  pm2 restart all
+  523  pm2 log
+  524  ls
+  525  clear
+  526  cd backend/
+  527  npx prisma studio
+  528  clear
+  529  ls
+  530  cd backend/
+  531  ls
+  532  vim .env
+  533  psql -h localhost -p 5432 -U dennohpeter 
+  534  psql -h localhost -p 5432 -U postgres 
+  535  ls
+  536  clear
+  537  ls
+  538  pm2 log
+  539  ls
+  540  cd backend/
+  541  ls
+  542  pm2 status
+  543  pm2 logs
+  544  ls
+  545  cd backend/
+  546  ls
+  547  pm2 logs
+  548  ls
+  549  npx prisma generate
+  550  pm2 restart
+  551  pm2 status
+  552  pm2 restart 0
+  553  pm2 logs
+  554  npx prisma generate
+  555  pm2 restart 0
+  556  pm2 logs
+  557  pm2 status
+  558  ls
+  559  npx prisma db push
+  560  npx prisma generate
+  561  npx prisma db push
+  562  pm2 restar all
+  563  pm2 restart all
+  564  pm2 log
+  565  pm2 status
+  566  pm2 restart 0
+  567  clear
+  568  pm2 logs 0
+  569  pm2 restart 0
+  570  clear
+  571  pm2 logs 0
+  572  clear
+  573  pm2 restart 0
+  574  pm2 logs 0
+  575  cd backend/
+  576  ls
+  577  clear
+  578  npx prisma generate
+  579  npx prisma db push
+  580  npx prisma db seed
+  581  clear
+  582  pm2 log
+  583  ls
+  584  cd backend/
+  585  pm2 logs 0
+  586  clear
+  587  pm2 logs 0
+  588  ls
+  589  cd backend/
+  590  ls
+  591  cd backend/
+  592  ls
+  593  nano .env
+  594  pm2 restart
+  595  pm2 restart 0
+  596  pm2 logs 0
+  597  pm2 status
+  598  pm2 restart 0
+  599  pm2 logs 0
+  600  ls
+  601  cd backend/
+  602  ls
+  603  nano .env
+  604  pm2 logs 0
+  605  pm2 log
+  606  pm2 log 
+  607  l
+  608  ls
+  609  clear
+  610  cd backend/
+  611  npx prisma generate
+  612  npx prisma db push
+  613  pm2 restart all
+  614  pm2 log 
+  615  cd backend/
+  616  ls
+  617  npx prisma generate
+  618  npx prisma db push
+  619  pm2 restart
+  620  pm2 restart 0
+  621  pm2 logs 0
+  622  pm2 logs 0
+  623  pm2 status 0
+  624  pm2 logs 0
+  625  pm2 restart 0
+  626  pm2 logs
+  627  pm2 restart 0
+  628  pm2 logs 0
+  629  cd backend/
+  630  ls
+  631  nano .env
+  632  cd backend/
+  633  nano .env
+  634  pm2 restart 0
+  635  pm2 logs 0
+  636  pm2 log 
+  637  pm2 logs 0
+  638  cd backend/
+  639  npx prisma generate
+  640  npx prisma db push
+  641  pm2 restart all
+  642  pm2 log
+  643  cd backend/
+  644  nano .env
+  645  pm2 logs 0
+  646  pm2 logs
+  647  ls
+  648  cd backend/
+  649  ls
+  650  clear
+  651  npx prisma generate
+  652  npx prisma db push
+  653  npx prisma generate
+  654  clear
+  655  npx prisma generate
+  656  npx prisma db push
+  657  clear
+  658  pm2 restart all
+  659  pm2 log
+  660  cd backend/
+  661  vim .env
+  662  pm2 log
+  663  cd backend/
+  664  clear
+  665  npx prisma generate
+  666  npx prisma db push
+  667  npx prisma generate
+  668  npx prisma db push
+  669  pm2 logs 0
+  670  cd backend/
+  671  clear
+  672  npx prisma generate
+  673  npx prisma db push
+  674  pm2 logs 0
+  675  npx prisma db push
+  676  npx prisma generate
+  677  ls
+  678  cd backend/
+  679  npx prisma db push
+  680  pm2 logs 0
+  681  ls
+  682  cd backend/
+  683  npx prisma db push
+  684  pm2 logs 0
+  685  cd backend/
+  686  nano .env
+  687  pm2 restart 0
+  688  pm2 logs 0
+  689  pm2 restart 0
+  690  pm2 logs 0
+  691  nano .env
+  692  pm2 logs 0
+  693  pm2 restart 0
+  694  pm2 logs 0
+  695  nano .env
+  696  pm2 restart 0
+  697  pm2 logs 0
+  698  ls
+  699  cd backend/
+  700  ls
+  701  npx prisma db push
+  702  clear
+  703  cd backend/
+  704  npx primsa generate
+  705  ls
+  706  npx prisma generate
+  707  ls
+  708  cd backend/
+  709  ls
+  710  log
+  711  clear
+  712  ls
+  713  ngx-logs
+  714  ls
+  715  cd backend/
+  716  clear
+  717  pm2 log 
+  718  pm2 logs
+  719  pm2 restart -a
+  720  pm2 list
+  721  pm2 restart 0
+  722  pm2 logs
+  723  pm2 reload ecosystem.config.js --env production
+  724  pm2 reload ecosystem.config.js --env production
+  725  ls
+  726  pm2 reload backend.config.js --env production
+  727  pm2 reload --env production
+  728  clear
+  729  pm2 reload .github/workflows --env production
+  730  pm2 restart 0
+  731  pm2 reload ecosystem.config.js --env production
+  732  cd backend/
+  733  nano .env 
+  734  pm2 logs
+  735  history 
+  736  clear
+  737  pm2 logs 0
+  738  pm2 logs 0
+  739  nano .env
+  740  cat .env
+  741  cd backend/
+  742  ls
+  743  ls -a
+  744  cat .env
+  745  pm2 logs 0
+  746  ls
+  747  cd backend/
+  748  ls
+  749  cat .env
+  750  psql -U dennohpeter -d dollarmarkets -h localhost
+  751  cat .env
+  752  cd backend/
+  753  cat .env
+  754  psql -U dennohpeter -d dollarmarkets -h localhost
+  755  ls
+  756  cd backend/
+  757  ls
+  758  history
